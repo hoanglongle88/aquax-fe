@@ -1,0 +1,5 @@
+export const filterControlClassName =
+  "h-[46px]! rounded-lg border-[#d7e6e1]! bg-[#f6fbf9]! text-[16px] text-slate-950 shadow-none lg:h-[50px]!";
+
+export const selectControlClassName =
+  "h-[46px]! [&_.ant-select-selector]:h-[46px]! [&_.ant-select-selector]:min-h-[46px]! [&_.ant-select-selector]:rounded-lg! [&_.ant-select-selector]:border-[#d7e6e1]! [&_.ant-select-selector]:bg-[#f6fbf9]! [&_.ant-select-selector]:px-4! [&_.ant-select-selector]:shadow-none! [&_.ant-select-selection-search-input]:h-[44px]! [&_.ant-select-selection-item]:flex! [&_.ant-select-selection-item]:items-center! [&_.ant-select-selection-item]:text-[16px]! [&_.ant-select-selection-placeholder]:flex! [&_.ant-select-selection-placeholder]:items-center! [&_.ant-select-selection-placeholder]:text-[16px]! [&_.ant-select-selection-placeholder]:text-slate-400! [&_.ant-select-arrow]:text-slate-500! lg:h-[50px]! lg:[&_.ant-select-selector]:h-[50px]! lg:[&_.ant-select-selector]:min-h-[50px]! lg:[&_.ant-select-selection-search-input]:h-[48px]!";
